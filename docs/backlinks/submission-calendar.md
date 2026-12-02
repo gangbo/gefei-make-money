@@ -33,6 +33,7 @@
 - 第 6 天：2026-11-28 至 11-30 已结束。1 个上线（Notion 公开页，rel 未知）；Dreamwidth 跳过（条款禁止外链和 SEO）；Glitch 跳过（已停止托管）；Indie Hackers 注册受阻（只有 Google 注册）；Steam Community 注册受阻（被当成 VPN/代理拒绝）。
 - 第 7 天：2026-11-30 已结束。1 个上线（HackMD 繁中笔记，nofollow）；GitLab 注册受阻（要手机短信或信用卡验证）；Ludum Dare 注册受阻（要邀请码）；Speaker Deck 跳过（条款禁止引流/SEO 内容）；Show HN 待 Gary 决定（需作者本人在线回复评论）。
 - 第 8 天：2026-12-01 完成，3 个上线（Bear Blog 文章无 rel、Mataroa 文章无 rel、Telegraph 页面 nofollow）；ふりーむ！发帖受阻（只收指定工具做的 HTML5 游戏包，不收原创程序）；巴哈姆特发帖受阻（新会员要手机认证才能在哈啦区发文，且板规禁商业广告）。
+- 第 9 天：2026-12-02 已结束，0 个上线。遊戲基地发帖受阻（注册页只见手机号，条款禁未经授权的商业行为和广告）；4Gamers 发帖受阻（要 Google/Facebook 登入，站规禁商业广告）；LiveJournal 发帖受阻（2025-12 起新免费账号只能私人发文）；Qiita 跳过（条款明文禁 SEO 目的投稿，nofollow）；Zenn 跳过（条款禁广告目的、技术文平台，nofollow）。
 
 ## 怎么用
 
