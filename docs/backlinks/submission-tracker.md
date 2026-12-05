@@ -192,7 +192,7 @@ Xing 为德语区职业资料页，Jugem 为日语博客，RocketPunch 为韩国
 | Canva | [canva.com](https://www.canva.com/) | [ ] | [ ] | - | - | [ ] |
 | Lichess | [lichess.org](https://lichess.org/) | [ ] | - | - | - | - |
 | CakeResume | [cakeresume.com](https://www.cakeresume.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| sizu.me | [sizu.me](https://sizu.me/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| sizu.me | [sizu.me](https://sizu.me/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 sizu.me 请用日语；CakeResume 可用中英。Dribbble／Canva 更适合有视觉素材的 Chartseat 或 TikTomato。
 
