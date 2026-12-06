@@ -95,7 +95,7 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | Zenn | [zenn.dev](https://zenn.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | note | [note.com](https://note.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | はてなブログ | [hatenablog.com](https://hatenablog.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| ProtoPedia | [protopedia.net](https://protopedia.net/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| ProtoPedia | [protopedia.net](https://protopedia.net/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博客，需要时见语区清单，本表不全部展开。
 
