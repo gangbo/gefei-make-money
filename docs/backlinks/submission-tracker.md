@@ -23,6 +23,8 @@ PuzzleBento 每次投稿的详细记录见 [submission-log.md](submission-log.md
 
 Puzzle Hub、Foundplay、IgnLab GameHub、I Love Web Games、SlowDen、All Daily Puzzles 已因 2024+ 新域名从本表撤出。Foundplay／GameHub 若以后升回，仍建议按单款游戏交 2–3 个最完整的页面，不要只交首页。
 
+Kongregate、Armor Games 已在第 14 天核过上传条款：须平台托管，且禁止或无法自助放置官网外链，不适合作为外链日历渠道，故未列入本表勾选。
+
 ---
 
 ## 通用免费目录与发布站（老域名，仍保留）

@@ -117,7 +117,7 @@ Velog,velog.io,https://velog.io/,KO / 韩国,博客与内容,2017-12-01,200,免�
 A to Z Teacher Stuff Forums,atozteacherstuff.com,https://forums.atozteacherstuff.com/,EN / US-Global,论坛,1999-01-04,200,免费,帖子正文 / 个人资料页,"Chartseat, OnlinePollMaker",可用-有门槛,论坛 200，1999 年域名。Teacher Time Out 在 2026-11-04 仍有讨论，但多数教学板块最近帖偏少（如 General Education 可见活动停在 2026-02）。只适合教师身份聊课堂座位或课堂投票，勿硬广。
 AddictingGames,addictinggames.com,https://www.addictinggames.com/,EN / US-Global,游戏社区,2002-08-28,200,免费,游戏页,PuzzleBento,可用-有门槛,网页游戏门户，HTTP 200，RDAP 2002-08-28。偏托管。
 AlternativeTo,alternativeto.net,https://alternativeto.net/faq/,EN / US-Global,目录站,2008-01-18,403 (Cloudflare),免费,目录条目,All,可用-有门槛,本次补查域名创建时间为 2008-01-18。免费提交，队列可能很长；可选付费加速审核。应用须支持英语。
-Armor Games,armorgames.com,https://armorgames.com/,EN / US-Global,游戏社区,2005-09-29,200,免费,游戏页,PuzzleBento,可用-有门槛,网页游戏门户，HTTP 200，RDAP 2005-09-29。上传条款需自行阅读，偏托管。
+Armor Games,armorgames.com,https://armorgames.com/,EN / US-Global,游戏社区,2005-09-29,200,免费,游戏页,PuzzleBento,可用-有门槛,网页游戏门户，HTTP 200，RDAP 2005-09-29。无自助上架，仅邮件 mygame@armorgames.com 策展托管；社区 ToS 禁商业导流外链。Day 14（2026-12-07）跳过，未注册未投稿。
 Beehaw,beehaw.org,https://beehaw.org/,EN / US-Global,社交媒体,2021-09-01,200,免费,帖子正文,All,可用-有门槛,Lemmy 实例，HTTP 200，RDAP 2021-09-01。注册与发帖规则偏严，常需审批，标有门槛。
 BetaPage,betapage.co,https://betapage.co/,EN / US-Global,目录站,2015-08-16,200,未知,目录条目,All,可用-有门槛,产品目录，HTTP 200，whois.com 2015-08-16。免费提交边界未完全确认，费用未知。
 Board Game Arena,boardgamearena.com,https://boardgamearena.com/,EN / US-Global,游戏社区,2010-11-13,200,免费,个人资料页,PuzzleBento,可用-有门槛,在线桌游平台，HTTP 200，RDAP 2010-11-13。资料页或可留链，不是网页游戏目录。
@@ -162,7 +162,7 @@ Instagram,instagram.com,https://www.instagram.com/,EN / US-Global,社交媒体,2
 Instructables,instructables.com,https://www.instructables.com/,EN / US-Global,博客与内容,2005-06-22,200,免费,教程正文,"Chartseat, InvoiceNeat, PuzzleBento",可用-有门槛,首页 200，2005 年域名。How-to 社区，适合发「如何排婚礼/教室座位」「如何做一份发票」等步骤教程并在文中引用自己的工具；禁止无步骤的广告贴。
 JayIsGames,jayisgames.com,https://jayisgames.com/,EN / US-Global,博客与内容,2004-12-10,200,免费,评测投稿,PuzzleBento,可用-有门槛,网页游戏评测站，HTTP 200，RDAP 2004-12-10。以编辑评测为主，可尝试投稿 PuzzleBento，不保证收录。
 Kickstarter,kickstarter.com,https://www.kickstarter.com/,EN / US-Global,目录站,1998-12-15,403 (Cloudflare),免费,项目页,All,可用-有门槛,众筹平台，脚本 403，RDAP 1998-12-15。适合正式活动，不是日常发链。
-Kongregate,kongregate.com,https://www.kongregate.com/,EN / US-Global,游戏社区,2006-05-07,200,免费,作品展示板块,PuzzleBento,可用-有门槛,首页 HTTP 200，RDAP 注册于 2006-05-07。网页游戏门户，通常要平台托管而非纯外链回官网，上传条款需自行阅读后再决定是否投放 PuzzleBento。
+Kongregate,kongregate.com,https://www.kongregate.com/,EN / US-Global,游戏社区,2006-05-07,200,免费,作品展示板块,PuzzleBento,可用-有门槛,首页 HTTP 200，RDAP 注册于 2006-05-07。须托管 HTML5/Unity/iframe；Game License（2026-03-09）禁止未经书面同意的 outbound links，提交清单亦拒站外链接。不适合只放官网的外链日历。Day 14（2026-12-07）跳过，未注册未上传。
 Lemmy (lemmy.world),lemmy.world,https://lemmy.world/,EN / US-Global,社交媒体,2023-05-31,403 (Cloudflare),免费,帖子正文 / 个人资料页,All,可用-有门槛,脚本遇到 Cloudflare 403，但域名 2023 年注册且实例仍在运营。各社区版规不同，禁止纯广告；可当非 Reddit 的联邦论坛备选，先读目标社区规则再发。
 Lobste.rs,lobste.rs,https://lobste.rs/,EN / US-Global,论坛,2011-12-13,200,免费,帖子正文 / 个人资料页,All,可用-有门槛,首页 200。rdap.org 对 .rs 无记录，回退塞尔维亚 RNIDS WHOIS：Registration date 13.12.2011。邀请制，对自我推广很敏感，有邀请后再投真正有讨论价值的帖，勿群发。
 Logic Masters India,logicmastersindia.com,https://logicmastersindia.com/,EN / US-Global,游戏社区,2008-09-04,200,免费,资料页 / 论坛,PuzzleBento,可用-有门槛,印度逻辑谜题社区，HTTP 200，RDAP 2008-09-04。高匹配 PuzzleBento，须先参与谜题活动，不要纯广告。
