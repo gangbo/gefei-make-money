@@ -195,10 +195,12 @@ Xing 为德语区职业资料页，Jugem 为日语博客，RocketPunch 为韩国
 | Dribbble | [dribbble.com](https://dribbble.com/) | - | [ ] | - | [ ] | [ ] |
 | Canva | [canva.com](https://www.canva.com/) | [ ] | [ ] | - | - | [ ] |
 | Lichess | [lichess.org](https://lichess.org/) | [ ] | - | - | - | - |
-| CakeResume | [cakeresume.com](https://www.cakeresume.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| CakeResume | [cakeresume.com](https://www.cakeresume.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | sizu.me | [sizu.me](https://sizu.me/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 sizu.me 请用日语；CakeResume 可用中英。Dribbble／Canva 更适合有视觉素材的 Chartseat 或 TikTomato。
+
+CakeResume 第 14 天已发布作品集（现域名为 cake.me）：[PuzzleBento · 蜘蛛紙牌](https://www.cake.me/portfolios/puzzlebento)。因首页外链接近 20% 上限，落地页改为 https://puzzlebento.com/zh/games/spider-solitaire/ ，锚文本「蜘蛛紙牌」。公开页外链经 l.cake.me 跳转，rel 为 nofollow noreferrer noopener。
 
 ## 提交时请自行补记（可选）
 
