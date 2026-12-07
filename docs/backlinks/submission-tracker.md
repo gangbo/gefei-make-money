@@ -97,11 +97,13 @@ YouTube、Blogger 按 2026-12-08 的约定跳过：必须使用 Google 登录、
 | PLiCy | [plicy.net](https://plicy.net/) | [x] | - | - | - | - |
 | Qiita | [qiita.com](https://qiita.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Zenn | [zenn.dev](https://zenn.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| note | [note.com](https://note.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| note | [note.com](https://note.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | はてなブログ | [hatenablog.com](https://hatenablog.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | ProtoPedia | [protopedia.net](https://protopedia.net/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博客，需要时见语区清单，本表不全部展开。
+
+note 第 10 天 bot 邮箱注册被拒，2026-12-08 改用 chicaizaelmo1999@gmail.com 补发：[立ったブロックと寝たブロックで、マスの使い方が変わる](https://note.com/puzzlebento/n/n60a3b04ef9cd)。落地页 https://puzzlebento.com/ja/games/rolling-block/ ，锚文本「ローリングブロック」。公开页 rel 为 noopener nofollow。
 
 ---
 
