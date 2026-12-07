@@ -53,7 +53,7 @@ G2 更适合能讲成软件／团队工具的站点；PuzzleBento 是游戏合�
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
 | Show HN | [指南](https://news.ycombinator.com/showhn.html) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Indie Hackers | [产品区](https://www.indiehackers.com/products) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| DEV Community | [写文章](https://dev.to/new) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| DEV Community | [写文章](https://dev.to/new) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Hashnode | [引导](https://hashnode.com/onboard) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Medium | [medium.com](https://medium.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Pinterest | [pinterest.com](https://www.pinterest.com/) | [ ] | [ ] | - | - | - |
@@ -64,6 +64,8 @@ G2 更适合能讲成软件／团队工具的站点；PuzzleBento 是游戏合�
 | Crunchbase 公司页 | [创建说明](https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile) | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室座位图）。Crunchbase 同一运营主体只需创建一个公司页，五个域名列在该页即可，不必重复建档。
+
+DEV Community 第 4 天 bot 邮箱注册被拒（"Email is not included in allowed domains."），2026-12-08 改用 chicaizaelmo1999@gmail.com 补发：[When a Slitherlink 3 sits in a corner, two edges are already decided](https://dev.to/puzzlebento/when-a-slitherlink-3-sits-in-a-corner-two-edges-are-already-decided-1dd5)。落地页 https://puzzlebento.com/games/slitherlink/ ，锚文本 "closed loop on the dots"。公开页 rel 为 noopener noreferrer，未见 nofollow；未登录 HTML 未见 noindex。
 
 ---
 
