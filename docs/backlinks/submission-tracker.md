@@ -83,6 +83,8 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | Bear Blog | [bearblog.dev](https://bearblog.dev/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | HTML5 Game Devs Forum | [html5gamedevs.com](https://www.html5gamedevs.com/) | [x] | - | - | - | - |
 
+YouTube、Blogger 按 2026-12-08 的约定跳过：必须使用 Google 登录、没有邮箱注册。About.me、Cosense (Scrapbox) 同样处理，勾选维持未完成。
+
 ---
 
 ## 日语区高优（推荐-免费可用）
