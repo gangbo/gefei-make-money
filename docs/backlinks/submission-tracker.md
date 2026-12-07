@@ -115,6 +115,8 @@ Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博�
 | Matters | [matters.town](https://matters.town/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 噗浪 Plurk | [plurk.com](https://www.plurk.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 
+痞客邦 PIXNET 第 14 天注册受阻：密码必须含 !@$*，保险库生成的其他符号会被注册页丢掉，未能提交。勾选维持未完成。
+
 ---
 
 ## 法语区高优（推荐-免费可用）
