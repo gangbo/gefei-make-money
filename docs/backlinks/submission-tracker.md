@@ -109,7 +109,7 @@ Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博�
 
 | 渠道 | 入口 | puzzlebento.com | chartseat.com | onlinepollmaker.com | invoiceneat.com | tiktomato.com |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
-| iT邦幫忙 | [ithelp.ithome.com.tw](https://ithelp.ithome.com.tw/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| iT邦幫忙 | [ithelp.ithome.com.tw](https://ithelp.ithome.com.tw/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | 方格子 VOCUS | [vocus.cc](https://vocus.cc/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 痞客邦 PIXNET | [pixnet.net](https://www.pixnet.net/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Matters | [matters.town](https://matters.town/) | [ ] | [ ] | [ ] | [ ] | [ ] |
