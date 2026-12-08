@@ -121,11 +121,13 @@ note 第 10 天 bot 邮箱注册被拒，2026-12-08 改用 chicaizaelmo1999@gmai
 | 方格子 VOCUS | [vocus.cc](https://vocus.cc/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 痞客邦 PIXNET | [pixnet.net](https://www.pixnet.net/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Matters | [matters.town](https://matters.town/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 噗浪 Plurk | [plurk.com](https://www.plurk.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| 噗浪 Plurk | [plurk.com](https://www.plurk.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 痞客邦 PIXNET 第 14 天注册受阻：密码必须含 !@$*，保险库生成的其他符号会被注册页丢掉，未能提交。勾选维持未完成。
 
 方格子 VOCUS 第 15 天跳过：有 Email 注册，但帮助中心要求完成手机验证（目前仅开放台湾手机号码）才能发佈內容、留言；海外替代方案要输入姓名、护照号码、收件地址并上传护照影本。违反不用手机、不用实名的约定，未注册、未发文。勾选维持未完成。
+
+噗浪 Plurk 第 15 天已上线：[公开噗](https://www.plurk.com/p/3jhlrq59hr)，落地页 https://puzzlebento.com/zh/games/word-lattice/ ，锚文本「字母交換格」，rel 为 nofollow。资料页 https://www.plurk.com/puzzlebento 的 About 外链在注册未满 3 天时站方不显示，目前公开页看不到。
 
 ---
 
